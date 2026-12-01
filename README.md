@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-tui-preview
 
 Shared zero-`tokio` HTML/Markdown and inline terminal image preview modals for BiteFoundry TUI applications (`teams`, `outlook`, `onenote`, `sharepoint`, `notion`, `atlassian`, `obsidian`).
